@@ -3,7 +3,7 @@
 
 package:
   name: r-tidytext
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 993be302d9c9a668e364669b62a50b756e92290d063c816298d67c25f1e597d9
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
